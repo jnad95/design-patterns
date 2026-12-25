@@ -1,3 +1,4 @@
 title: Design Patterns
-description: Notes on software and distributed systems design patterns
+description: Curated notes on software and distributed systems design patterns
 theme: jekyll-theme-cayman
+markdown: kramdown
